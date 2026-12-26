@@ -1,12 +1,50 @@
-# Environment variables (secrets)
+# Local secrets and environment configuration
 .env
+.env.*
+!.env.example
+!.env.*.example
+*.env
+!*.env.example
 env_DimDiscord
 dimitrisPC.env
 secret.py
 
-# Virtual environment
+# Python environments and bytecode
+.Python
 .venv/
-
-# Python cache
+venv/
+env/
+ENV/
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build output
+build/
+dist/
+VDMonitor/build/
+!VDMonitor/dist/
+VDMonitor/dist/*
+!VDMonitor/dist/VDMonitor.exe
+
+# Logs
+*.log
+
+# Editor and operating system files
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+.vscode-test/
